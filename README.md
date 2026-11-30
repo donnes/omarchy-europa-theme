@@ -30,16 +30,14 @@ The screenshot shows the bar on the left edge, which is a shell setting rather t
 
 ## Other accents
 
-To use another accent, change `accent` in `colors.toml`, and the `rgba(e1ebf7aa)` border in `hyprland.lua`, to one of these:
+`variants/` holds five more accents, each a full theme: Lime (`#cef058`), Seafoam (`#8fd8d2`), Periwinkle (`#93b6f2`), Apricot (`#ff9f67`) and Purple (`#cba6f7`). With the clone from the full install above, link one as its own theme and give it the wallpapers:
 
-| Accent | Color |
-| --- | --- |
-| Ice (default) | `#e1ebf7` |
-| Lime | `#cef058` |
-| Seafoam | `#8fd8d2` |
-| Periwinkle | `#93b6f2` |
-| Apricot | `#ff9f67` |
-| Purple | `#cba6f7` |
+```sh
+ln -s ~/omarchy-europa-theme/variants/lime ~/.config/omarchy/themes/europa-lime
+mkdir -p ~/.config/omarchy/backgrounds/europa-lime
+cp ~/omarchy-europa-theme/backgrounds/* ~/.config/omarchy/backgrounds/europa-lime/
+omarchy-theme-set europa-lime
+```
 
 ## Credits
 
